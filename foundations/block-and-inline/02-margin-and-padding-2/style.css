@@ -7,14 +7,24 @@ body {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 8px;
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  font-size: 16px;
+  padding: 8px;
 }
 
 button {
   background: white;
+  display: block;
+  margin: auto;
+}
+
+.button-container {
+  text-align: center;
+  margin-top: 8px;
 }
